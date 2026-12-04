@@ -1,1 +1,357 @@
 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TITRE DE L'ARTICLE - Pour que je me souvienne</title>
+
+<meta name="description" content="Résumé de l'article">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Georgia, serif;
+background:#f7f3e9;
+color:#3a2a15;
+line-height:1.7;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+.parchemin{
+background:#f7ebca;
+padding:40px;
+border-radius:15px;
+box-shadow:0 0 30px rgba(0,0,0,0.30);
+border:3px solid #92703e;
+margin-top:20px;
+margin-bottom:20px;
+}
+
+h1{
+color:#6a3d0f;
+text-align:center;
+margin-bottom:25px;
+}
+
+h2{
+color:#6a3d0f;
+margin-top:40px;
+margin-bottom:15px;
+padding-bottom:10px;
+border-bottom:2px solid #b89358;
+}
+
+p{
+margin-bottom:15px;
+}
+
+.bandeau{
+width:100%;
+height:auto;
+border-radius:10px;
+display:block;
+margin-bottom:25px;
+}
+
+.image-centree{
+display:block;
+margin:20px auto;
+max-width:100%;
+height:auto;
+border-radius:10px;
+}
+
+.encadre{
+background:#fff9ec;
+padding:20px;
+margin:25px 0;
+border-left:6px solid #8b6b39;
+border-radius:8px;
+}
+
+/* GALERIE 2 PHOTOS */
+
+.galerie-2{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+margin:20px 0;
+}
+
+.galerie-2 img{
+width:calc(50% - 8px);
+border-radius:10px;
+}
+
+/* GALERIE 3 PHOTOS */
+
+.galerie-3{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+margin:20px 0;
+}
+
+.galerie-3 img{
+width:calc(33.333% - 10px);
+border-radius:10px;
+}
+
+/* PHOTOS TAILLES DIFFERENTES */
+
+.galerie-mixte{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+margin:20px 0;
+}
+
+.photo-grande{
+flex:2;
+}
+
+.photo-petite{
+flex:1;
+}
+
+.galerie-mixte img{
+width:100%;
+height:auto;
+border-radius:10px;
+display:block;
+}
+
+/* VIDEO */
+
+.video-container{
+position:relative;
+padding-bottom:56.25%;
+height:0;
+overflow:hidden;
+margin:25px 0;
+}
+
+.video-container iframe{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+border:none;
+border-radius:10px;
+}
+
+/* SEPARATEUR */
+
+.separateur{
+border:none;
+height:2px;
+background:#b89358;
+margin:40px 0;
+}
+
+/* SIGNATURE */
+
+.signature{
+text-align:center;
+margin-top:40px;
+margin-bottom:20px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+}
+
+/* SMARTPHONE */
+
+@media(max-width:768px){
+
+.parchemin{
+padding:25px;
+}
+
+.galerie-2 img,
+.galerie-3 img,
+.photo-grande,
+.photo-petite{
+width:100%;
+flex:100%;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div style="text-align:center;
+margin-top:15px;
+margin-bottom:15px;
+font-size:120%;
+font-family:Georgia, serif;
+font-weight:bold;">
+
+<a href="index.html">Accueil</a> |
+<a href="communaute.html">Communauté</a> |
+<a href="apropos.html">À propos</a> |
+<a href="archives.html">Archives</a>
+
+</div>
+
+<div class="container">
+
+<div class="parchemin">
+
+<img src="images/bandeau-article.jpg"
+alt="Titre de l'article"
+class="bandeau">
+
+<h1>TITRE DE L'ARTICLE</h1>
+
+<p>
+Texte d'introduction...
+</p>
+
+<h2>Première partie</h2>
+
+<p>
+Votre texte...
+</p>
+
+<!-- PHOTO SIMPLE -->
+
+<img src="images/photo1.jpg"
+alt="Description"
+class="image-centree">
+
+<hr class="separateur">
+
+<h2>Deuxième partie</h2>
+
+<p>
+Votre texte...
+</p>
+
+<!-- 2 PHOTOS -->
+
+<div class="galerie-2">
+
+<img src="images/photo2.jpg" alt="">
+
+<img src="images/photo3.jpg" alt="">
+
+</div>
+
+<hr class="separateur">
+
+<h2>Troisième partie</h2>
+
+<p>
+Votre texte...
+</p>
+
+<!-- 3 PHOTOS -->
+
+<div class="galerie-3">
+
+<img src="images/photo4.jpg" alt="">
+<img src="images/photo5.jpg" alt="">
+<img src="images/photo6.jpg" alt="">
+
+</div>
+
+<hr class="separateur">
+
+<h2>Photos de formats différents</h2>
+
+<div class="galerie-mixte">
+
+<div class="photo-grande">
+<img src="images/grande-photo.jpg" alt="">
+</div>
+
+<div class="photo-petite">
+<img src="images/photo7.jpg" alt="">
+</div>
+
+<div class="photo-petite">
+<img src="images/photo8.jpg" alt="">
+</div>
+
+</div>
+
+<hr class="separateur">
+
+<h2>Vidéo</h2>
+
+<div class="video-container">
+
+<iframe
+src="https://www.youtube.com/embed/ID_DE_LA_VIDEO"
+title="Vidéo YouTube"
+allowfullscreen>
+</iframe>
+
+</div>
+
+<hr class="separateur">
+
+<!-- ENCADRÉ -->
+
+<div class="encadre">
+
+<strong>📌 Le saviez-vous ?</strong>
+
+<p>
+Ajoutez ici une anecdote, un supplément d'information ou une curiosité.
+</p>
+
+</div>
+
+<!-- SIGNATURE -->
+
+<div class="signature">
+
+<span style="
+font-family:'Yellowtail', cursive;
+color:#6a3d0f;
+font-size:26px;">
+@fred
+</span>
+
+<br>
+
+<a href="https://fred-hub159.github.io/pourquejemesouvienne"
+target="_blank"
+rel="noopener noreferrer"
+style="color:#6a3d0f; font-size:14px; text-decoration:none;">
+https://fred-hub159.github.io/pourquejemesouvienne
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+© Frédéric — Pour que je me souvienne
+</footer>
+
+</body>
+</html>
