@@ -7,7 +7,7 @@
 
 <title>TITRE DE L'ARTICLE - Pour que je me souvienne</title>
 
-<meta name="description" content="Résumé de l'article">
+<meta name="description" content="Description de l'article">
 
 <style>
 
@@ -19,76 +19,112 @@ box-sizing:border-box;
 
 body{
 font-family:Georgia, serif;
-background:#f7f3e9;
+line-height:1.8;
 color:#3a2a15;
-line-height:1.7;
+
+/* FOND FIXE CARNET */
+
+background-image:url("images/fond-carnet-voyage.jpg");
+background-repeat:no-repeat;
+background-position:center top;
+background-attachment:fixed;
+background-size:cover;
 }
 
-.container{
+/* MENU */
+
+.menu{
+text-align:center;
+margin:15px 0;
+font-size:120%;
+font-weight:bold;
+}
+
+.menu a{
+color:#000;
+text-decoration:none;
+margin:0 15px;
+}
+
+.menu a:hover{
+text-decoration:underline;
+}
+
+/* CONTENU */
+
+.contenu{
 width:90%;
-max-width:1200px;
+max-width:1050px;
 margin:auto;
+
+background:rgba(255,248,235,0.90);
+
+padding:30px;
+
+border-radius:12px;
+
+box-shadow:0 0 20px rgba(0,0,0,0.25);
+
+margin-bottom:30px;
 }
 
-.parchemin{
-background:#f7ebca;
-padding:40px;
-border-radius:15px;
-box-shadow:0 0 30px rgba(0,0,0,0.30);
-border:3px solid #92703e;
-margin-top:20px;
-margin-bottom:20px;
-}
+/* IDENTITE */
 
-h1{
-color:#6a3d0f;
+.identite{
 text-align:center;
 margin-bottom:25px;
 }
 
-h2{
-color:#6a3d0f;
-margin-top:40px;
-margin-bottom:15px;
-padding-bottom:10px;
-border-bottom:2px solid #b89358;
-}
-
-p{
-margin-bottom:15px;
-}
-
-.bandeau{
+.identite img{
+max-width:250px;
 width:100%;
 height:auto;
-border-radius:10px;
-display:block;
-margin-bottom:25px;
 }
 
-.image-centree{
+/* TITRE */
+
+h1{
+text-align:center;
+color:#6a3d0f;
+margin-bottom:20px;
+}
+
+.introduction{
+font-size:1.1rem;
+text-align:center;
+margin-bottom:30px;
+}
+
+/* PHOTOS */
+
+.photo-large{
+width:100%;
 display:block;
-margin:20px auto;
-max-width:100%;
-height:auto;
+margin:25px auto;
 border-radius:10px;
 }
 
-.encadre{
-background:#fff9ec;
-padding:20px;
-margin:25px 0;
-border-left:6px solid #8b6b39;
-border-radius:8px;
+.photo-moyenne{
+width:70%;
+display:block;
+margin:25px auto;
+border-radius:10px;
+}
+
+.photo-petite{
+width:45%;
+display:block;
+margin:25px auto;
+border-radius:10px;
 }
 
 /* GALERIE 2 PHOTOS */
 
 .galerie-2{
 display:flex;
-flex-wrap:wrap;
 gap:15px;
-margin:20px 0;
+margin:25px 0;
+flex-wrap:wrap;
 }
 
 .galerie-2 img{
@@ -100,38 +136,42 @@ border-radius:10px;
 
 .galerie-3{
 display:flex;
-flex-wrap:wrap;
 gap:15px;
-margin:20px 0;
+margin:25px 0;
+flex-wrap:wrap;
 }
 
 .galerie-3 img{
-width:calc(33.333% - 10px);
+width:calc(33.33% - 10px);
 border-radius:10px;
 }
 
-/* PHOTOS TAILLES DIFFERENTES */
+/* NOTES DE VOYAGE */
 
-.galerie-mixte{
-display:flex;
-flex-wrap:wrap;
-gap:15px;
+.note{
+background:#fff7dc;
+
+border-left:5px solid #a67c34;
+
+padding:15px;
+
+margin:25px 0;
+
+border-radius:8px;
+
+font-style:italic;
+}
+
+/* GIF DECORATIF */
+
+.gif-voyage{
+text-align:center;
 margin:20px 0;
 }
 
-.photo-grande{
-flex:2;
-}
-
-.photo-petite{
-flex:1;
-}
-
-.galerie-mixte img{
-width:100%;
+.gif-voyage img{
+max-width:80px;
 height:auto;
-border-radius:10px;
-display:block;
 }
 
 /* VIDEO */
@@ -141,7 +181,7 @@ position:relative;
 padding-bottom:56.25%;
 height:0;
 overflow:hidden;
-margin:25px 0;
+margin:30px 0;
 }
 
 .video-container iframe{
@@ -154,42 +194,54 @@ border:none;
 border-radius:10px;
 }
 
-/* SEPARATEUR */
+/* NOTES DU CARNET */
 
-.separateur{
-border:none;
-height:2px;
-background:#b89358;
-margin:40px 0;
+.carnet{
+background:#fffdf4;
+
+padding:20px;
+
+border:1px dashed #b89358;
+
+border-radius:10px;
+
+margin:35px 0;
+}
+
+.carnet h2{
+margin-bottom:15px;
+color:#6a3d0f;
 }
 
 /* SIGNATURE */
 
 .signature{
 text-align:center;
-margin-top:40px;
-margin-bottom:20px;
+margin-top:50px;
 }
 
-footer{
-text-align:center;
-padding:20px;
+.signature a{
+color:#6a3d0f;
+text-decoration:none;
 }
 
-/* SMARTPHONE */
+/* MOBILE */
 
 @media(max-width:768px){
 
-.parchemin{
-padding:25px;
+.contenu{
+width:95%;
+padding:20px;
+}
+
+.photo-moyenne,
+.photo-petite{
+width:100%;
 }
 
 .galerie-2 img,
-.galerie-3 img,
-.photo-grande,
-.photo-petite{
+.galerie-3 img{
 width:100%;
-flex:100%;
 }
 
 }
@@ -199,131 +251,116 @@ flex:100%;
 
 <body>
 
-<div style="text-align:center;
-margin-top:15px;
-margin-bottom:15px;
-font-size:120%;
-font-family:Georgia, serif;
-font-weight:bold;">
+<div class="menu">
 
-<a href="index.html">Accueil</a> |
-<a href="communaute.html">Communauté</a> |
-<a href="apropos.html">À propos</a> |
+<a href="index.html">Accueil</a>
+
+<a href="communaute.html">Communauté</a>
+
+<a href="apropos.html">À propos</a>
+
 <a href="archives.html">Archives</a>
 
 </div>
 
-<div class="container">
+<div class="contenu">
 
-<div class="parchemin">
+<div class="identite">
 
-<img src="images/bandeau-article.jpg"
-alt="Titre de l'article"
-class="bandeau">
+<img src="images/les-voyages-de-fred.png"
+alt="Les voyages de Fred">
 
-<h1>TITRE DE L'ARTICLE</h1>
+</div>
 
-<p>
-Texte d'introduction...
+<h1>P'tite balade à Rochefort et Saint-Hubert</h1>
+
+<p class="introduction">
+Depuis quelque temps, j'avais envie de retourner dans cette région que j'apprécie particulièrement...
 </p>
 
-<h2>Première partie</h2>
+<img src="images/photo-principale.jpg"
+alt=""
+class="photo-large">
 
 <p>
-Votre texte...
+Texte de l'article...
 </p>
 
-<!-- PHOTO SIMPLE -->
-
-<img src="images/photo1.jpg"
-alt="Description"
-class="image-centree">
-
-<hr class="separateur">
-
-<h2>Deuxième partie</h2>
-
-<p>
-Votre texte...
-</p>
-
-<!-- 2 PHOTOS -->
+<div class="gif-voyage">
+<img src="images/marcheur.gif" alt="">
+</div>
 
 <div class="galerie-2">
 
+<img src="images/photo1.jpg" alt="">
+
 <img src="images/photo2.jpg" alt="">
 
-<img src="images/photo3.jpg" alt="">
-
 </div>
-
-<hr class="separateur">
-
-<h2>Troisième partie</h2>
 
 <p>
-Votre texte...
+Quelques explications...
 </p>
 
-<!-- 3 PHOTOS -->
+<div class="note">
 
-<div class="galerie-3">
-
-<img src="images/photo4.jpg" alt="">
-<img src="images/photo5.jpg" alt="">
-<img src="images/photo6.jpg" alt="">
+📝 Note de voyage : cette photo a été prise en fin de matinée alors que le soleil éclairait parfaitement la façade.
 
 </div>
 
-<hr class="separateur">
+<img src="images/chateau.jpg"
+alt=""
+class="photo-moyenne">
 
-<h2>Photos de formats différents</h2>
+<p>
+Description du château...
+</p>
 
-<div class="galerie-mixte">
-
-<div class="photo-grande">
-<img src="images/grande-photo.jpg" alt="">
+<div class="gif-voyage">
+<img src="images/chateau.gif" alt="">
 </div>
-
-<div class="photo-petite">
-<img src="images/photo7.jpg" alt="">
-</div>
-
-<div class="photo-petite">
-<img src="images/photo8.jpg" alt="">
-</div>
-
-</div>
-
-<hr class="separateur">
-
-<h2>Vidéo</h2>
 
 <div class="video-container">
 
 <iframe
 src="https://www.youtube.com/embed/ID_DE_LA_VIDEO"
-title="Vidéo YouTube"
+title="Vidéo du voyage"
 allowfullscreen>
 </iframe>
 
 </div>
 
-<hr class="separateur">
+<div class="galerie-3">
 
-<!-- ENCADRÉ -->
+<img src="images/photo3.jpg" alt="">
 
-<div class="encadre">
+<img src="images/photo4.jpg" alt="">
 
-<strong>📌 Le saviez-vous ?</strong>
-
-<p>
-Ajoutez ici une anecdote, un supplément d'information ou une curiosité.
-</p>
+<img src="images/photo5.jpg" alt="">
 
 </div>
 
-<!-- SIGNATURE -->
+<div class="carnet">
+
+<h2>📓 Notes du carnet</h2>
+
+<p>📍 Rochefort</p>
+
+<p>📍 Saint-Hubert</p>
+
+<p>🏰 Château visité</p>
+
+<p>🌳 Promenade nature</p>
+
+<p>🍽 Gastronomie locale</p>
+
+<p>⭐ Coup de cœur de la journée</p>
+
+</div>
+
+<p>
+Conclusion du voyage...
+</p>
 
 <div class="signature">
 
@@ -338,8 +375,7 @@ font-size:26px;">
 
 <a href="https://fred-hub159.github.io/pourquejemesouvienne"
 target="_blank"
-rel="noopener noreferrer"
-style="color:#6a3d0f; font-size:14px; text-decoration:none;">
+rel="noopener noreferrer">
 https://fred-hub159.github.io/pourquejemesouvienne
 </a>
 
@@ -347,9 +383,7 @@ https://fred-hub159.github.io/pourquejemesouvienne
 
 </div>
 
-</div>
-
-<footer>
+<footer style="text-align:center; padding:20px;">
 © Frédéric — Pour que je me souvienne
 </footer>
 
