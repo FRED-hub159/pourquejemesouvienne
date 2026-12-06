@@ -130,7 +130,18 @@ body {
 }
 
 .faune-texte { margin-bottom:25px; }
-.faune-video { margin:30px 0; }
+.faune-video {
+    width: 60%;
+    max-width: 350px;
+    margin: 20px auto;
+}
+
+.faune-video iframe {
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    border: none;
+    border-radius: 10px;
+}
 
 .faune-images img {
     width:45%;
@@ -358,10 +369,8 @@ hr {
             </div>
  ✦✦✦
                 
-            <div class="faune-video">
+          <div class="faune-video">
     <iframe
-        width="90%"
-        height="600"
         src="https://www.youtube.com/embed/hpWP_CcpmpE"
         title="Cannelle s'amuse"
         frameborder="0"
