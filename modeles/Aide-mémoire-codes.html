@@ -153,6 +153,48 @@ tu dois avoir :
 
 ----------------
 
+
+  AGRANDIR OU DIMINUER UNE IMAGE :
+
+   <div class="faune-images">
+    <img src="images/cannelle4.jpg" alt="Cannelle tenant un jouet">
+   </div>
+
+  Exemple type
+  - Dans ton exemple, il n'y a aucune largeur définie
+  - Cela signifie que la taille de la photo est actuellement contrôlée par le CSS de ta page,
+  probablement par une règle du genre :
+
+  .faune-images img {
+    width: 100%;
+  } 
+
+  Pour agrandir uniquement cette photo :
+  Si tu veux agrandir uniquement cette photo, tu peux ajouter une largeur directement dans sa ligne :
+
+  <div class="faune-images">
+    <img src="images/cannelle4.jpg" alt="Cannelle tenant un jouet" style="width:600px;">
+  </div>
+
+  Pour la rendre plus petite :
+
+  <div class="faune-images">
+    <img src="images/cannelle4.jpg" alt="Cannelle tenant un jouet" style="width:300px;">
+  </div>
+
+  Tu peux retenir ceci :
+
+style="width:300px;"   ← petite
+style="width:500px;"   ← moyenne
+style="width:700px;"   ← grande
+style="width:900px;"   ← très grande
+
+Mais attention : si ton CSS impose déjà une limite (max-width), cette modification pourrait ne rien changer.
+  
+
+--------------------
+  
+
 Exemple pour avoir ce genre de présentation bien espacés avec des points en dessous de la phrase :
 
 <p>Cette semaine, le carnet de Fred accueille notamment :</p>
