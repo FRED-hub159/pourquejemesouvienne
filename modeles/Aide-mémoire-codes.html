@@ -189,7 +189,14 @@ style="width:500px;"   ← moyenne
 style="width:700px;"   ← grande
 style="width:900px;"   ← très grande
 
-Mais attention : si ton CSS impose déjà une limite (max-width), cette modification pourrait ne rien changer.
+Une largeur définie directement dans la balise <img> est prioritaire sur la règle générale du CSS,
+mais si le CSS contient un max-width, il faut aussi remplacer ou augmenter ce max-width,
+sinon l'image restera limitée à cette valeur maximale.
+
+Version encore plus courte :
+width définit la taille souhaitée ; max-width définit la limite à ne pas dépasser.
+
+C'est probablement cette deuxième phrase qui est la plus utile à conserver dans ton aide-mémoire. 👍 
   
 
 --------------------
