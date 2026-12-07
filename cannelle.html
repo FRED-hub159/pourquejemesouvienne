@@ -1,1 +1,730 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Nature & Animaux - Coups de coeur</title>
+    <meta name="description" content="Rubrique qui parle de la faune, de la nature et de sa préservation">
 
+    <!-- Police Yellowtail -->
+    <link href="https://fonts.googleapis.com/css2?family=Yellowtail&display=swap" rel="stylesheet">
+
+<style>
+body {
+    background:#f7f3e9;
+    font-family:"Book Antiqua", Palatino;
+    margin:0;
+    padding:0;
+}
+
+/* --- CONTENEUR GLOBAL --- */
+.scene-faune {
+    width:92%;
+    max-width:900px;
+    margin:80px auto;
+    position:relative;
+}
+
+/* --- TRONC + ANIMAUX DERRIÈRE --- */
+.tronc-back {
+    position:absolute;
+    top:-40px;
+    left:50%;
+    transform:translateX(-50%) scale(0.55);
+    width:600px;
+    height:auto;
+    z-index:-1;
+    opacity:0.85;
+}
+
+/* --- TRONC + ANIMAUX DEVANT --- */
+.tronc-front {
+    position:absolute;
+    bottom:-30px;
+    right:20px;
+    transform:scale(0.45);
+    width:600px;
+    height:auto;
+    z-index:3;
+    opacity:0.95;
+}
+
+/* --- CADRE ORGANIQUE --- */
+.cadre-organique {
+    background:rgba(255,255,255,0.90);
+    padding:25px 45px 30px 45px;
+    border-radius:70px 50px 80px 60px;
+    border:4px solid #c7b89a;
+    box-shadow:0 0 30px rgba(0,0,0,0.30);
+    position:relative;
+    z-index:2;
+}
+
+/* --- HÉRISSON DEVANT --- */
+.herisson {
+    position:absolute;
+    bottom:20px;
+    left:10px;
+    transform:scale(0.40);
+    width:400px;
+    height:auto;
+    z-index:4;
+}
+    
+/* --- TITRE --- */
+.faune-title {
+    background:#e8dfcf;
+    padding:18px 28px;
+    border-radius:30px;
+    border:1px solid #b8a892;
+    font-size:26pt;
+    font-weight:bold;
+    color:#5a4a3a;
+    text-align:center;
+    margin-bottom:40px;
+    box-shadow:0 0 12px rgba(0,0,0,0.18);
+}
+
+/* --- PHOTO --- */
+.faune-photo {
+    background:none;
+    padding:0;
+    margin:0 auto 20px auto;
+    border:none;
+    box-shadow:none;
+}
+
+.faune-photo img {
+    width:45%;
+    max-width:350px;
+    height:auto;
+    display:block;
+    margin:-4px auto 6px auto;
+    transform:translateY(-25px) rotate(-3deg);
+    border-radius:0;
+    box-shadow:none;
+}
+
+/* --- TEXTE --- */
+.faune-text {
+    font-size:17pt;
+    color:#5a4a3a;
+    line-height:1.7;
+    margin-top:-15px;
+    text-align:center;
+    margin-bottom:40px;
+}
+
+/* --- ESPACE FAUNE --- */
+.faune-espace {
+    background:#f7f3e9;
+    padding:18px 22px;
+    margin:25px auto 35px auto;
+    border-radius:18px;
+    width:85%;
+    box-shadow:0 0 12px rgba(0,0,0,0.12);
+    text-align:center;
+    font-size:14pt;
+    color:#5a4a3a;
+    font-family:"Book Antiqua", Palatino;
+    line-height:1.6;
+}
+
+.faune-texte { margin-bottom:25px; }
+.faune-video {
+    width: 60%;
+    max-width: 350px;
+    margin: 20px auto;
+}
+
+.faune-video iframe {
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    border: none;
+    border-radius: 10px;
+}
+
+.faune-images img {
+    width:45%;
+    max-width:300px;
+    margin:10px;
+    border-radius:12px;
+    box-shadow:0 0 10px rgba(0,0,0,0.15);
+}
+
+/* --- NOTE NATURE --- */
+.faune-note {
+    background:#f7f3e9;
+    padding:22px;
+    border-left:8px solid #7a8f6a;
+    border-radius:18px;
+    font-size:15pt;
+    color:#4a3f35;
+    font-style:italic;
+    box-shadow:0 0 14px rgba(0,0,0,0.15);
+    margin-bottom:45px;
+}
+
+/* --- GIF ANIMÉ --- */
+.faune-gif {
+    width:100%;
+    text-align:center;
+    margin:120px 0 40px 0;
+}
+
+.faune-gif img {
+    max-width:100%;
+    height:auto;
+    max-height:120px;
+}
+
+/* --- SÉPARATEUR --- */
+.faune-separator {
+    width:75%;
+    height:4px;
+    background:linear-gradient(to right, #7a8f6a, #c7b89a);
+    margin:45px auto;
+    border-radius:4px;
+}
+
+/* --- SIGNATURE --- */
+.faune-signature {
+    text-align:center;
+    margin-top:25px;
+}
+.faune-signature span {
+    font-family:Yellowtail;
+    color:#3d2f24;
+    font-size:28px;
+    text-shadow:1px 1px 1px #bfbfbf;
+}
+.faune-signature a {
+    color:#1DA1F2;
+    font-size:15px;
+    text-decoration:none;
+}
+
+/* --- COMMENTAIRES --- */
+.commentaire-simple,
+.publies-simple {
+    width:92%;
+    max-width:900px;
+    margin:40px auto;
+    padding:25px;
+    background:#ffffff;
+    border-radius:18px;
+    border:2px solid #c7b89a;
+    box-shadow:0 0 18px rgba(0,0,0,0.15);
+    font-family:"Book Antiqua", Palatino;
+    color:#5a4a3a;
+}
+
+.commentaire-simple h2,
+.publies-simple h2 {
+    text-align:center;
+    margin-top:0;
+}
+
+.commentaire-simple input,
+.commentaire-simple textarea {
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    border-radius:8px;
+    border:1px solid #999;
+    box-sizing:border-box;
+}
+
+.commentaire-simple button {
+    margin-top:15px;
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+    background:#e0e0e0;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.commentaire-item {
+    margin-bottom:15px;
+}
+
+.commentaire-item a {
+    color:#1DA1F2;
+    text-decoration:none;
+}
+
+.date-commentaire {
+    font-size:85%;
+    color:#555;
+}
+
+hr {
+    width:60%;
+    margin:20px auto;
+    border:0;
+    border-top:1px solid #ccc;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ⭐ MENU HAUT ⭐ -->
+<div style="text-align:center; margin-top:20px; font-size:120%; font-family:Georgia, serif; font-weight:bold;">
+  <a href="index.html" style="color:#000; text-decoration:none; margin-right:15px;">Accueil</a>
+  <a href="communaute.html" style="color:#000; text-decoration:none; margin-right:15px;">Communauté</a>
+  <a href="apropos.html" style="color:#000; text-decoration:none; margin-right:15px;">À propos</a>
+  <a href="archives.html" style="color:#000; text-decoration:none;">Archives</a>
+</div>
+
+<!-- ⭐ TITRE PRINCIPAL + DATE ⭐ -->
+<header>
+    <div style="text-align:center; font-family:Georgia, serif; font-size:24px; margin-top:20px; margin-bottom:6px;">
+        <h1>Cannelle</h1>
+    </div>
+    <p style="text-align:center; font-family:Georgia, serif; font-size:18px; margin-top:0; margin-bottom:15px;">
+        Publié le 28/03/2025
+    </p>
+</header>
+
+<div class="scene-faune">
+
+    <!-- HÉRISSON DEVANT -->
+    <img src="images/herisson.png" class="herisson" alt="Hérisson">
+
+    <!-- CADRE ORGANIQUE -->
+    <div class="cadre-organique">
+
+        <div class="faune-title">
+            Nature & Animaux — Coups de coeur
+        </div>
+
+        <!-- IMAGE DU TRONC -->
+        <div class="faune-photo">
+            <img src="images/tronc-animaux.png" alt="Tronc et animaux">
+        </div>
+
+        <p class="faune-text">
+            <center><h2>Quelques nouvelles de ma p'tite Chihuahua</h2></center>
+        </p>
+
+        <!-- ⭐ ESPACE POUR TEXTE / IMAGES / VIDÉO ⭐ -->
+        <div class="faune-espace">
+            <div class="faune-texte">
+
+                <center>✦✦✦</center><br>
+
+                <img src="images/cannelle4.jpg"
+                     alt="Cannelle tenant un jouet"
+                     style="max-width:600px;">
+
+                <p style="text-align:justify; margin-top:20px; margin-bottom:15px;">
+                    Elle a sept mois depuis le vingt de ce mois et pèse 3kg600. En fait, elle a déjà sa taille et son poids d'adulte.
+                    Il faut dire que je surveille bien son alimentation et cela avec l'aide d'une cousine qui est dans l'élevage...
+                    pas de la même race, mais elle est de toute façon de bons conseils.
+                    Elle déguste ses 80 gr de croquettes par jour en deux fois.
+                    Bien sûr, le week-end, j'agrémente son alimentation de morceaux de poulets (cuits à la vapeur) mélangés avec ses croquettes, jamais seules pour ne pas l'habituer à ne manger que ça.
+                    Je me suis également renseigné pour savoir si les fruits étaient indiqués et lesquels ? Et donc, elle apprécie aussi beaucoup quelques morceaux de banane et de pomme.
+                </p>
+
+                <div class="faune-images">
+                    <img src="images/gamelle.png" alt="Gamelle anti-glouton">
+                </div>
+
+                <p style="text-align:justify; margin-top:15px; margin-bottom:15px;">
+                    La gamelle anti-glouton est une astuce que je suis obligé d'utiliser. Il semble que pendant les quelques premiers mois de sa jeune vie, elle a été obligée de se battre pour manger et donc,
+                    afin qu'elle ne dévore pas sa gamelle trop vite, j'utilise ce système qui l'oblige à se nourrir plus lentement.
+                </p>
+
+                <div class="faune-images">
+                    <img src="images/cannelle5.jpg" alt="Cannelle mange">
+                </div>
+
+                <p style="text-align:justify; margin-top:15px; margin-bottom:20px;">
+                    Elle est très intelligente, amitieuse et cajoleuse et en abuse... et je craque à chaque fois !
+                    Car, il faut savoir qu'elle n'est toujours pas propre et que lorsque je l'emmène promener au parc, j'ai beau prendre mon temps, afin qu'elle sente bien les messages de ses congénères et que donc,
+                    ça la motive pour ses besoins, Mademoiselle ne prétends toujours pas faire ses besoins dans la nature, lui préférant très nettement le carrelage de l'appartement.
+                    J'avoue que parfois, c'est de ma faute ! Il faut dire qu'habitant au deuxième étage et sans ascenseur, je ne vais pas assez vite le matin pour la sortir.
+                </p>
+
+                <img src="images/cannelle6.jpg"
+                     alt="Cannelle sur un banc"
+                     style="max-width:600px;">
+
+                <p style="text-align:justify; margin-top:15px; margin-bottom:15px;">
+                    Bien sûr, étant encore très jeune, il lui faut 1 ou 2 fois par jour ses périodes de jeux où elle m'amène ses jouets afin que je lui relance pour le plaisir de me les rapporter.
+                    Ce que je fais avec beaucoup de plaisir tellement elle est comique et sait très bien se faire comprendre.
+                </p>
+
+                <div class="faune-images">
+                    <img src="images/cannelle7.jpg" alt="Cannelle sur un banc">
+                </div>
+
+                <p style="text-align:center;">
+                    ✦✦✦
+                </p>
+
+                <div class="faune-video">
+                    <iframe
+                        src="https://www.youtube.com/embed/hpWP_CcpmpE"
+                        title="Cannelle s'amuse"
+                        frameborder="0"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+                <p style="text-align:center;">
+                    ✦✦✦
+                </p>
+
+                <p style="text-align:justify; margin-top:15px; margin-bottom:15px;">
+                    Elle apprécie beaucoup les balades en voiture. Il faut dire que ma soeur lui a offert un superbe panier avec ceintures de sécurité tout confort.
+                </p>
+
+                <div class="faune-images">
+                    <img src="images/cannelle8.jpg" alt="Cannelle dans son panier en voiture">
+                </div>
+
+                <div class="faune-images">
+                    <img src="images/cannelle9.jpg" alt="Cannelle dans son panier en voiture">
+                </div>
+
+                <p style="text-align:justify; margin-top:15px; margin-bottom:15px;">
+                    Elle s'est fait un "copain" qui s'appelle Tenok, le chien de ma tante. Un Cocker américain à qui elle pique les jouets tout en lui faisant de petits bisous pour se faire pardonner.
+                    Et lui de se laisser faire car il a plus de 10 ans et prend beaucoup de patience avec cette petite femelle turbulente.
+                </p>
+
+              <p style="text-align:center;">
+    ✦✦✦
+</p>
+
+</div> <!-- faune-texte -->
+
+<div class="faune-images">
+    <img src="images/note-presences.png"
+         alt="Cannelle attend les commentaires de mes lecteurs">
+</div>
+
+</div> <!-- faune-espace -->
+
+<div class="faune-note">
+    <center>🌱 La faune, c'est la Terre qui respire</center>
+</div>
+
+<div class="faune-gif">
+    <img src="images/barre-automne-ecureuilSonnetteCenterblog.gif"
+         alt="Séparateur animé">
+</div>
+
+<div class="faune-separator"></div>
+
+            <!-- Signature -->
+            <p class="faune-signature">
+                <span>@fred</span><br>
+                <a href="https://fred-hub159.github.io/pourquejemesouvienne">
+                    https://fred-hub159.github.io/pourquejemesouvienne
+                </a>
+            </p>
+
+        </div>
+
+    </div> <!-- FIN DU CADRE ORGANIQUE -->
+
+</div>
+
+<!-- ⭐ ÉPISODES (fond beige) ⭐ -->
+<div style="width:92%; max-width:700px; margin:20px auto; padding-top:15px; border-top:1px solid #ccc;">
+
+    <strong style="display:block; text-align:center;">Vous aimerez aussi :</strong><br><br>
+
+    <div style="display:flex; gap:40px; justify-content:center;">
+
+       <a href="#" onclick="return false;" style="color:#1DA1F2; text-decoration:none; text-align:center;">
+    <img src="images/faune.jpg" style="width:80px; border-radius:6px;">
+    <div>Article précédent</div>
+</a>
+
+        </a>
+
+       <a href="#" onclick="return false;" style="color:#1DA1F2; text-decoration:none; text-align:center;">
+    <img src="images/faune.jpg" style="width:80px; border-radius:6px;">
+    <div>Article suivant</div>
+</a>
+
+
+    </div>
+
+<!-- ⭐ FORMULAIRE + COMMENTAIRES ⭐-->
+<div style="margin-top:30px; background:#ffffff; padding:25px; border-radius:12px; width:92%; max-width:700px; box-sizing:border-box; border:2px solid #999; margin-left:auto; margin-right:auto;">
+
+    <h2 style="text-align:center; color:#000; margin-top:0;">Laisser un commentaire</h2>
+
+<p style="text-align:center; color:#000; font-size:15px; margin-bottom:15px;">
+    Les commentaires sont soumis à modération et doivent être approuvés avant publication.
+</p>
+
+    
+    <form action="https://api.web3forms.com/submit" method="POST" style="color:#000;">
+<input type="hidden" name="access_key" value="f7e36439-a640-4aac-9d79-cb32c03ca5e3">
+
+    <label style="display:block; margin-top:10px;">Votre nom, pseudo ou URL :</label>
+    <input type="text" name="nom" required
+           style="width:100%; padding:10px; border-radius:8px; margin-bottom:15px; box-sizing:border-box; border:1px solid #999;"
+           placeholder="Ex : Marie, Magalou, https://monblog.com">
+
+    <label style="display:block; margin-top:10px;">Votre message :</label>
+    <textarea name="message" required
+              style="width:100%; height:150px; padding:10px; border-radius:8px; margin-bottom:15px; box-sizing:border-box; border:1px solid #999;"></textarea>
+
+    <!-- ⭐ Champ que tu utilises déjà (A adapter en fonction du titre de l'article) ⭐ -->
+    <input type="hidden" name="article" value="Les nuisibles - Le renard">
+
+    <!-- ⭐ Ligne magique : envoie automatiquement l’URL de la page ⭐ -->
+    <input type="hidden" name="page" id="pageField">
+
+    <script>
+        document.getElementById("pageField").value = window.location.href;
+    </script>
+
+    <div style="text-align:center; margin-top:10px;">
+        <button type="submit"
+                style="padding:10px 20px; background:#e0e0e0; color:#000; border:none; border-radius:8px; font-weight:bold; cursor:pointer;">
+            Envoyer
+        </button>
+    </div>
+
+    </form>
+
+</div>
+<!-- ⭐ FIN CADRE BLANC 2 ⭐ -->
+
+
+<!-- ⭐ COMMENTAIRES PUBLIES ⭐ -->
+<div style="margin-top:20px; background:#ffffff; padding:25px; border-radius:12px; width:92%; max-width:700px; box-sizing:border-box; border:2px solid #999; margin-left:auto; margin-right:auto;">
+
+    <h2 style="text-align:center; color:#000; margin-top:0;">Commentaires publiés</h2>
+
+
+    <!-- ⭐ Exemple de commentaire ⭐ -->
+
+    
+   <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="http://www.elisagilbert-photography.com/" style="color:#1DA1F2; text-decoration:none;">
+         Petits Bonheurs
+
+            </a>
+        </strong><br>
+
+        Contente de lire ces bonnes nouvelles de "ta Jeune fille" Elle est choyée et a auprès de toi une vie harmonieuse. Tu fais de ton mieux. Une vraie Princesse. Bises pour toi et caresses pour elle<br>
+
+        <span style="font-size:85%; color:#555;">
+          Posté le : 07/04/2025 à 10:18
+        </span>
+    </div>
+
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+    
+    
+     <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="https://anika76.eklablog.com/" style="color:#1DA1F2; text-decoration:none;">
+         Vagabonder avec @nik@
+
+            </a>
+        </strong><br>
+
+        Elle est adorable ta petite Cannelle, tu ne dois pas t'ennuyer avec elle.<br>
+    La gamelle à piquots est très pratique, j'en ai une aussi pour ma Naya sinon elle s'étouffais de manger trop vite.<br>
+    Bisous, bonne soirée<br>
+
+        <span style="font-size:85%; color:#555;">
+          Posté le : 31/03/2025 à 18:08
+        </span>
+    </div>
+
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+
+
+  <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="https://florence-marquise.vefblog.net/" style="color:#1DA1F2; text-decoration:none;">
+         FlorenceMarquise
+            </a>
+        </strong><br>
+
+        Bonjour cher Fred,<br>
+        Bel article que tu consacres à ta petite chienne. Elle est trop mimi sur les photos ! Elle te tient compagnie, tu ne dois pas t'ennuyer avec elle.<br>
+        Hier on s'est baladés mais pas longtemps car il a plu. Aujourd'hui on aura du soleil et la semaine aussi avec des températures douces tant mieux.<br>
+    Passe une bonne journée, bisous, calins à Cannelle de ma part<br>
+        Florence<br>
+
+        <span style="font-size:85%; color:#555;">
+          Posté le : 31/03/2025 à 07:48
+        </span>
+    </div>
+
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+
+
+      <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="https://lacalobra.eklablog.com/" style="color:#1DA1F2; text-decoration:none;">
+         LACA
+            </a>
+        </strong><br>
+
+        adorable elle ressemble à un fennec je trouve ..<br>
+        elle es tbien soignée ça se voit , pour le pipi certains chiens se retienne d'autres non , mon amie gisèle qui a eu plein de chiens tous propres les 2 derniers etait comme la tienne,
+    elle avait un balcon donc mettait des journeaux par terre et descendait tout en allant la promener, mais elle ne faisait pas dehors que dedans,
+    et l'hiver faisait dans la cuisine, tou s les jours elle passait le sol au sanithol avant de dejeuner ..<br>
+    mon amie etait agée et au 4ème etage et souvent l'ascenseur en panne et se levait tard le matin ça compliquait la chose, il est vrai qu'en pavillon quand on a qu'à ouvrir la porte c'est plus pratique ..
+    mais bon sinon on trouve des combines..<br>
+    tu peux mettre des journaux dans la salle de bain,? mieux que la cuisine je trouve moi perso..<br>
+    et un coup par terre pour laver ensuite une fois par jour .<br>
+    8 mois c'est encore jeune...<br>
+    maman toujorus en observation mais mercredi prochain commence la kiné donc amélioration.. bon w.end à toi fred les commentaires sont durs à passer doivent faire une maintenance.. je t'embrasse flo<br>
+  
+
+        <span style="font-size:85%; color:#555;">
+          Posté le : 29/03/2025 à 19:12
+        </span>
+    </div>
+
+    <div class="reponse-officielle">
+    <span style="font-weight:bold; color:#b08a5c;">
+        ✒ Réponse de l’auteur — mise à jour le 30 mars 2025
+    </span><br><br>
+
+    C'est vrai, tu as raison. Il y a une certaine ressemblance à un Fennec. Plusieurs personnages de mon entourage, eux, la comparait vaguement par la couleur de son pelage à un jeune renard. Mais, ta comparaison est plus juste.<br>
+    </div>
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+    
+     <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="https://blinkies4u.eklablog.com/" style="color:#1DA1F2; text-decoration:none;">
+           Pixelie25
+            </a>
+        </strong><br>
+
+       Bonjour Fred !<br><br>
+        Hé ! C'est une "nana" et je crois qu'elle a bien compris le mode d'emploi ! 😺<br><br>
+        Je viens d'aller re-regarder les premières photos que tu m'avais envoyées et c'est fou de voir que son regard a changé ! Il n'est plus un peu dans le vague mais pétillant !<br>
+        Par contre, je n'avais pas remarqué ses oreilles ! Comme les fennecs !<br>
+        Le syndrome de la privation... Mon Pépère l'exprimait autrement car, au lieu de se jeter goulument sur sa gamelle, il planquait des croquettes dans les coins les plus improbables ! 
+    Il a fallu plusieurs mois pour qu'il comprenne que le "buffet" était dispo en permanence et qu'il s'autorégule. Je pense que pour ta Pépette, ça viendra avec le temps.<br><br>
+        Comme pour ses besoins, d'ailleurs ! Pour le moment, elle est peut-être encore dans la phase de "territorialité" et puis il y a les habitudes du refuge, non ?<br>
+    En tout cas, c'est un bonheur de la voir cavaler ! Pas de doute, elle est bien !!!<br>
+Merci pour ces belles et bonnes nouvelles !<br><br>
+    Bisous et câlins à Cannelle !<br>
+
+        <span style="font-size:85%; color:#555;">
+          Posté le : 29/03/2025 à 12:17
+        </span>
+    </div>
+ <div class="reponse-officielle">
+    <span style="font-weight:bold; color:#b08a5c;">
+        ✒ Réponse de l’auteur — mise à jour le 30 mars 2025
+    </span><br><br>
+
+Oui, j'en parlais encore ici avec des amis... du fait qu'elle était restée dans une cage avec un congénère pendant un long mois à la S.P.A. et forcément, elle faisait ses besoins à l'endroit où elle se trouvait....
+    pourtant nettoyer tous les jours par les membres de la société protectrice des animaux, mais ça prend du temps....<br>
+ </div>
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+
+
+    <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="https://naturaimer.eklablog.com/" style="color:#1DA1F2; text-decoration:none;">
+           Marisarra
+            </a>
+        </strong><br>
+
+       Bonjour, oh oui la princesse Cannelle est belle, et a un " maitre " très attentif et fier d'elle, longue vie heureuse à Cannelle et bravo Fred de nous l'avoir si bien présentée. Amitiés.<br>
+   
+
+        <span style="font-size:85%; color:#555;">
+          Posté le : 28/03/2025 à 11:11
+        </span>
+    </div>
+
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+    
+    
+       <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="http://violette70.eklablog.com/" style="color:#1DA1F2; text-decoration:none;">
+           Bernadette pseudo violette70
+            </a>
+        </strong><br>
+
+       Bonjour Fred,<br>
+        Adorable ta petite chienne Cannelle, merci pour les infos sur la<br>
+        nourriture, on les aime beaucoup nos petites boules de poils !<br>
+        Merci pour ce joli partage, caresse à Cannelle.<br>
+        Belle journée et un doux week-end.<br>
+        Bise amicale -violette<br>
+
+        <span style="font-size:85%; color:#555;">
+          Posté le : 28/03/2025 à 10:32
+        </span>
+    </div>
+
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+
+     <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="https://albert-danielle.eklablog.com/" style="color:#1DA1F2; text-decoration:none;">
+         bebert33
+            </a>
+        </strong><br>
+
+       bonjour Fred , ah oui elle est superbe ta petite chienne, j'aime beaucoup les petits chiens ! merci pour les infos sur la nourriture !
+    oui il faut faire attention et c'est comme ça qu'on les aime ces boules de poils ! merci pour les photos et ta belle présentation encadrée et la petite vidéo également !!! 
+    , plein de caresses pour elle ... ça elle a droit hi hi wouaffe beau weekend a+<br>
+
+        <span style="font-size:85%; color:#555;">
+          Posté le : 28/03/2025 à 09:34
+        </span>
+    </div>
+
+ <div class="reponse-officielle">
+    <span style="font-weight:bold; color:#b08a5c;">
+        ✒ Réponse de l’auteur — mise à jour le 28 mars 2025
+    </span><br><br>
+
+Ma présentation que tu apprécies (et dont je te remercie), je ne sais pas si je pourrai le faire longtemps dans l'avenir car j'avais fais des copier-coller d'anciennes publications sur Eklablog.
+    Certaines ne passent plus mais celle-ci (pour l'instant !) : oui ? Tant mieux !<br>
+ </div>
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+    
+
+    
+    <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="https://mamyvel-creations.eklablog.com/" style="color:#1DA1F2; text-decoration:none;">
+         mamyvel
+            </a>
+        </strong><br>
+
+       Bonjour Fred ! oh ! qu'elle est chou cette petite Cannelle !
+    elle a de grandes oreilles dis-donc, tu as adorablement raconté sa petite vie, que je souhaite longue et heureuse ! merci pour ce beau moment de partage, bon WE, bises, amitiés<br>
+
+        <span style="font-size:85%; color:#555;">
+          Posté le : 28/03/2025 à 09:19
+        </span>
+    </div>
+
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+
+    
+    <!-- ⭐ Fin des commentaires ⭐ -->
+</div>
+</div>
+
+<!-- Footer -->
+<footer style="text-align:center; margin-top:40px; color:#555;">
+    © Frédéric — Pour que je me souvienne
+</footer>
+
+</html>
