@@ -209,6 +209,51 @@ margin:30px 0;
 font-size:0.95em;
 }
 
+  /* CARNET PHOTO */
+
+.album-voyage{
+max-width:650px;
+margin:40px auto;
+text-align:center;
+}
+
+.album{
+position:relative;
+width:100%;
+background:#fffdf4;
+border:1px solid #c8b38b;
+border-radius:10px;
+padding:20px;
+box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+.page-photo{
+width:100%;
+height:350px;
+object-fit:cover;
+border-radius:6px;
+}
+
+.navigation-album{
+display:flex;
+justify-content:space-between;
+margin-top:15px;
+}
+
+.bouton-album{
+cursor:pointer;
+font-size:32px;
+color:#7b5a2e;
+user-select:none;
+padding:10px;
+}
+
+.numero-page{
+margin-top:10px;
+font-style:italic;
+color:#6a3d0f;
+}
+
 /* SIGNATURE */
 
 .signature{
@@ -274,6 +319,39 @@ alt="Les voyages de Fred">
 Depuis quelque temps, j'avais envie de retourner dans cette région que j'apprécie particulièrement...
 </p>
 
+<div class="album-voyage">
+
+<h2>📖 Album photos</h2>
+
+<div class="album">
+
+<img id="photo-album"
+     src="images/photo1.jpg"
+     class="page-photo"
+     alt="Photo du voyage">
+
+<div class="navigation-album">
+
+<span class="bouton-album"
+onclick="precedente()">
+◀
+</span>
+
+<span class="bouton-album"
+onclick="suivante()">
+▶
+</span>
+
+</div>
+
+<div class="numero-page">
+Page <span id="numero">1</span> / 5
+</div>
+
+</div>
+
+</div>
+  
 <img src="images/photo-principale.jpg"
 alt=""
 class="photo-large">
@@ -396,5 +474,51 @@ https://fred-hub159.github.io/pourquejemesouvienne
 © Frédéric — Pour que je me souvienne
 </footer>
 
+<script>
+
+const photos = [
+"images/photo1.jpg",
+"images/photo2.jpg",
+"images/photo3.jpg",
+"images/photo4.jpg",
+"images/photo5.jpg"
+];
+
+let page = 0;
+
+function afficherPhoto(){
+
+document.getElementById("photo-album").src = photos[page];
+
+document.getElementById("numero").textContent = page + 1;
+
+}
+
+function suivante(){
+
+if(page < photos.length - 1){
+
+page++;
+
+afficherPhoto();
+
+}
+
+}
+
+function precedente(){
+
+if(page > 0){
+
+page--;
+
+afficherPhoto();
+
+}
+
+}
+
+</script>
+  
 </body>
 </html>
