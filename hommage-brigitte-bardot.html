@@ -208,6 +208,8 @@
 
  <!-- ⭐ TU COLLES ICI LES AUTRES BLOCS ⭐ -->
 
+   <!-- ⭐ TU COLLES ICI LES AUTRES BLOCS ⭐ -->
+
   <div style="
     background:#ffffff;
     padding:25px;
@@ -217,9 +219,51 @@
     border-radius:12px;
     border:1px solid #000;
 ">
+
+<h2 style="
+    text-align:center;
+    color:#000;
+    font-family:Georgia, serif;
+    font-size:28px;
+    margin-top:0;
+    margin-bottom:20px;
+">
+    Vos commentaires
+</h2>
+
 <p style="text-align:center; color:#000; font-size:15px; margin-bottom:15px;">
     Les commentaires sont soumis à modération et doivent être approuvés avant publication.
 </p>
+
+<form action="https://api.web3forms.com/submit" method="POST" style="color:#000;">
+
+      
+      <form action="https://api.web3forms.com/submit" method="POST" style="color:#000;">
+<input type="hidden" name="access_key" value="f7e36439-a640-4aac-9d79-cb32c03ca5e3">
+
+        <label>Votre nom, pseudo ou URL :</label>
+        <input type="text" name="name" required
+               style="width:100%; padding:10px; border-radius:8px; border:1px solid #999; margin-bottom:15px;">
+
+        <label>Votre message :</label>
+        <textarea name="message" required
+                  style="width:100%; height:150px; padding:10px; border-radius:8px; border:1px solid #999; margin-bottom:15px;"></textarea>
+
+        <input type="hidden" name="article" value="Hommage à Brigitte Bardot">
+
+        <!-- ⭐ Ligne magique -->
+        <input type="hidden" name="page" id="pageField">
+        <script>
+            document.getElementById("pageField").value = window.location.href;
+        </script>
+
+        <div style="text-align:center;">
+            <button type="submit"
+                    style="padding:10px 20px; background:#e0e0e0; border:none; border-radius:8px; font-weight:bold;">
+                Envoyer
+            </button>
+        </div>
+    </form>
 
       
       <form action="https://api.web3forms.com/submit" method="POST" style="color:#000;">
