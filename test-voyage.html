@@ -238,6 +238,7 @@ border-radius:6px;
 .navigation-album{
 display:flex;
 justify-content:space-between;
+align-items:center;
 margin-top:5px;
 }
 
@@ -250,10 +251,11 @@ padding:10px;
 }
 
 .numero-page{
-margin-top:2px;
 font-style:italic;
 color:#6a3d0f;
+font-size:1.1em;
 }
+
 
 /* SIGNATURE */
 
@@ -349,6 +351,10 @@ onclick="precedente()">
 ◀
 </span>
 
+<span class="numero-page">
+Page <span id="numero">1</span> / 4
+</span>
+
 <span class="bouton-album"
 onclick="suivante()">
 ▶
@@ -356,9 +362,9 @@ onclick="suivante()">
 
 </div>
 
-<div class="numero-page">
+<span class="numero-page">
 Page <span id="numero">1</span> / 4
-</div>
+</span>
 
 </div>
 
