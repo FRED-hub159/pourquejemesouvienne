@@ -712,3 +712,133 @@ lightbox.onclick = () => {
 🔎 pour les découvertes insolites
 📸 pour les photos souvenirs
 ⭐ pour les coups de cœur
+
+----------------------------------
+
+SYSTÈME ANCIEN EKLABLOG : ALBUM À CLICS SUCCESSIFS
+
+Principe :
+
+- Une photo est affichée au départ.
+- Un clic dans l'image fait apparaître la photo suivante.
+- Un nouveau clic affiche encore une autre photo.
+- Ainsi de suite jusqu'à la dernière image.
+
+Ce n'est PAS :
+
+❌ un diaporama automatique
+
+❌ un album avec flèches
+
+❌ un livre à pages tournantes
+
+C'est :
+
+✅ une succession de photos révélées au clic.
+
+Le système repose sur :
+
+- une image de fond (photo visible au départ)
+- plusieurs images superposées et masquées
+- des zones transparentes recevant les clics
+- du CSS qui rend progressivement visibles les photos suivantes
+
+Ce système fonctionnait sur l'ancien Eklablog.
+
+Il doit être testé avant utilisation sur GitHub Pages.
+
+Utilisation idéale :
+
+✅ grands voyages
+
+✅ circuits de plusieurs jours
+
+✅ Alsace
+
+✅ Bretagne
+
+✅ Allemagne
+
+✅ dossiers contenant beaucoup de photos
+
+Pour les petits voyages ou balades :
+
+✅ préférer le mini-album actuel avec les flèches.
+
+-------------------------------------------------------
+CODE SOURCE
+-------------------------------------------------------
+
+HTML :
+
+<p style="text-align:center;">
+(Clique sur l'image ci-dessous)
+</p>
+
+<div style="
+width:800px;
+height:600px;
+margin:30px auto;
+border:4px solid white;
+box-shadow:4px 4px 6px black;
+background:url('images/photo1.jpg');
+background-size:800px 600px;
+position:relative;
+overflow:hidden;
+">
+
+<input id="cd1" class="cd" type="text">
+<input id="cd2" class="cd" type="text">
+<input id="cd3" class="cd" type="text">
+<input id="cd4" class="cd" type="text">
+<input id="cd5" class="cd" type="text">
+
+*Un lien potentiellement dangereux a été supprimé*
+*Un lien potentiellement dangereux a été supprimé*
+*Un lien potentiellement dangereux a été supprimé*
+*Un lien potentiellement dangereux a été supprimé*
+*Un lien potentiellement dangereux a été supprimé*
+
+</div>
+
+CSS :
+
+.cd{
+position:absolute;
+z-index:5;
+width:800px;
+height:600px;
+background:transparent;
+border:none;
+}
+
+.br{
+position:absolute;
+z-index:1;
+width:800px;
+height:600px;
+opacity:0;
+}
+
+#cd1{
+z-index:8;
+}
+
+#cd1:focus ~ #cd2,
+#cd2:focus ~ #cd3,
+#cd3:focus ~ #cd4,
+#cd4:focus ~ #cd5{
+z-index:10;
+}
+
+#cd1:focus ~ #br1,
+#cd2:focus ~ #br2,
+#cd3:focus ~ #br3,
+#cd4:focus ~ #br4,
+#cd5:focus ~ #br5{
+opacity:1;
+}
+
+REMARQUE IMPORTANTE :
+
+Conserver également une copie du code original Eklablog de l'ami, car certaines subtilités peuvent avoir été adaptées au fil du temps. Avant de supprimer définitivement la version Eklablog, faire un essai complet sur GitHub Pages.
