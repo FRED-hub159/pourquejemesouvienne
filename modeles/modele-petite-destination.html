@@ -1,1 +1,1160 @@
 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>P'tite balade à Rochefort et à Saint-Hubert - Pour que je me souvienne</title>
+
+<meta name="description" content="Mini-excursion dans le Sud de la Belgique - Rochefort et Saint-Hubert">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Georgia, serif;
+color:#3a2a15;
+line-height:1.8;
+background:#f7f3e9;
+
+min-height:100vh;
+display:flex;
+flex-direction:column;
+
+margin:0;
+padding:0;
+}
+
+
+
+/* MENU */
+
+.menu{
+text-align:center;
+margin:15px 0;
+font-size:120%;
+font-weight:bold;
+}
+
+.menu a{
+color:#000;
+text-decoration:none;
+margin:0 15px;
+}
+
+.menu a:hover{
+text-decoration:underline;
+}
+
+/* CONTENU */
+
+.contenu{
+width:90%;
+max-width:1050px;
+margin:auto;
+padding:30px 30px 30px 65px;
+margin-bottom:30px;
+
+background-image:url("images/image-fond-chatGPT.png");
+background-repeat:no-repeat;
+background-position:left max(5vw, calc((100vw - 1050px)/2)) top;
+background-attachment:fixed;
+background-size:min(90vw, 1050px) auto;
+
+
+background-color:rgba(255,255,255,0.12);
+border:2px solid #b89358;
+border-radius:15px;
+overflow:hidden;
+}
+
+
+/* IDENTITE */
+
+.identite{
+text-align:center;
+margin-top:100px;
+margin-bottom:25px;
+}
+
+.identite img{
+max-width:250px;
+width:100%;
+height:auto;
+}
+
+/* TITRE */
+
+h1{
+text-align:center;
+color:#6a3d0f;
+margin-bottom:20px;
+}
+
+.introduction{
+font-size:1.1rem;
+text-align:left;
+margin-bottom:30px;
+margin-left:0;
+max-width:none;
+}
+.intro-voyage{
+max-width:700px;
+margin:0 auto;
+}
+
+  p{
+text-align:justify;
+margin-bottom:15px;
+}
+
+/* PHOTOS */
+
+.photo-large{
+width:100%;
+display:block;
+margin:25px auto;
+border-radius:10px;
+}
+
+.photo-moyenne{
+width:70%;
+display:block;
+margin:25px auto;
+border-radius:10px;
+}
+
+.photo-vedette{
+width:80%;
+max-width:900px;
+display:block;
+margin:35px auto;border-left:6px solid #000000;
+border-top:6px solid #ffd700;
+border-right:6px solid #d00000;
+border-bottom:6px solid #000000;
+
+border-radius:10px;
+}
+
+.photo-discrete{
+width:35%;
+max-width:300px;
+display:block;
+margin:20px auto;
+border-radius:8px;
+}
+
+
+
+
+
+/* GALERIE 2 PHOTOS */
+
+.galerie-2{
+display:flex;
+gap:15px;
+margin:25px 0;
+flex-wrap:wrap;
+}
+
+.galerie-2 img{
+width:calc(50% - 8px);
+border-radius:10px;
+}
+
+/* GALERIE 3 PHOTOS */
+
+.galerie-3{
+display:flex;
+gap:15px;
+margin:25px 0;
+flex-wrap:wrap;
+}
+
+.galerie-3 img{
+width:calc(33.33% - 10px);
+border-radius:10px;
+}
+
+/* PHOTOS HORIZONTALES SUPERPOSEES */
+
+.galerie-horizontale{
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:25px;
+margin:30px 0;
+}
+
+.galerie-horizontale img{
+width:80%;
+max-width:750px;
+height:auto;
+border-radius:10px;
+}
+
+.galerie-horizontale img:first-child{
+width:70%;
+max-width:750px;
+}
+
+/* NOTES DE VOYAGE */
+
+.note{
+max-width:500px;
+
+background:#fff7dc;
+
+border-left:5px solid #a67c34;
+
+padding:12px;
+
+margin:25px 0;
+
+border-radius:8px;
+
+font-style:italic;
+
+display:block;
+}
+
+/* GIF DECORATIF */
+
+.gif-voyage{
+text-align:center;
+margin:20px 0;
+}
+
+.gif-voyage img{
+max-width:80px;
+height:auto;
+}
+
+/* VIDEO */
+
+.video-container{
+max-width:500px;
+margin:25px auto;
+}
+
+.video-container iframe{
+width:100%;
+height:281px;
+border:none;
+border-radius:10px;
+}
+
+/* NOTES DU CARNET */
+
+.carnet{
+max-width:500px;
+
+background:#fff7dc;
+
+border-left:5px solid #a67c34;
+
+padding:12px;
+
+margin:25px 0;
+
+border-radius:8px;
+
+text-align:left;
+}
+
+.carnet p{
+text-align:left;
+margin-bottom:8px;
+font-style:normal;
+}
+
+  /* CARNET PHOTO */
+
+.album-voyage{
+max-width:700px;
+margin:40px auto;
+text-align:center;
+}
+
+.album{
+position:relative;
+width:100%;
+background:#fffdf4;
+border:1px solid #c8b38b;
+border-radius:10px;
+padding:15px;
+box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+.page-photo{
+width:100%;
+height:400px;
+object-fit:contain;
+border-radius:6px;
+}
+
+.navigation-album{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-top:5px;
+}
+
+.bouton-album{
+cursor:pointer;
+font-size:32px;
+color:#7b5a2e;
+user-select:none;
+padding:10px;
+}
+
+.numero-page{
+font-style:italic;
+color:#6a3d0f;
+font-size:1.1em;
+}
+
+/* SYMBOLES DECORATIFS */
+
+.symboles-centres{
+text-align:center;
+margin:20px 0;
+}
+
+/* SIGNATURE */
+
+.signature{
+text-align:center;
+margin-top:50px;
+}
+
+.signature a{
+color:#6a3d0f;
+text-decoration:none;
+}
+
+/* PIED DE PAGE */
+
+footer{
+background:#f7f3e9;
+text-align:center;
+padding:20px;
+margin-top:0;
+}
+
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+
+.contenu{
+width:95%;
+padding:20px;
+}
+
+.photo-moyenne,
+.photo-vedette,
+.photo-discrete{
+width:100%;
+}
+
+.galerie-2 img,
+.galerie-3 img{
+width:100%;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="menu">
+
+<a href="index.html">Accueil</a>
+
+<a href="communaute.html">Communauté</a>
+
+<a href="apropos.html">À propos</a>
+
+<a href="archives.html">Archives</a>
+
+</div>
+
+<div class="contenu">
+
+<div class="identite">
+
+<img src="images/les-voyages-de-fred.jpg"
+alt="Les voyages de Fred">
+
+</div>
+
+<h1>P'tite balade dans le Sud du pays</h1>
+
+  <div>
+   <img src="images/carte-rochefort-saint-hubert.jpg"
+    alt="Carte de la Belgique avec deux points rouges pour désigner les villes de Rochefort et Saint-Hubert"
+    style="width:400px; display:block; margin:30px auto;">
+    
+     <img src="images/rochefort.gif"
+    alt="Titre : Rochefort en jaune tacheté"
+    style="width:500px; display:block; margin:30px auto;">
+</div>
+
+<div class="intro-voyage">
+
+<p class="introduction">
+Cette petite ville touristique largement contenue dans une boucle de la Lomme est située dans la province de Namur. Les ruines de son château comtale dont les parties les plus anciennes sont datées du XIIè siècle
+  dominent la ville depuis un éperon rocheux et offrent un panorama sur la vallée. Au centre, l'église Notre-Dame de la Visitation
+(1870-1874).
+</p>
+
+</div>
+
+<div class="album-voyage">
+
+<h2>📖 Mini-album photos</h2>
+
+<div class="album">
+
+<img id="photo-album"
+     src="images/rochefort01.jpg"
+     class="page-photo"
+     alt="Photo du voyage">
+
+
+<div class="navigation-album">
+
+<span class="bouton-album"
+onclick="precedente()">
+◀
+</span>
+
+<span class="numero-page">
+Page <span id="numero">1</span> / 4
+</span>
+
+<span class="bouton-album"
+onclick="suivante()">
+▶
+</span>
+
+</div>
+
+</div>
+
+</div>
+  
+<img src="images/photo-principale.jpg"
+alt=""
+class="photo-large">
+
+<p>
+Lors de la <em>Bataille de France</em> pendant la Seconde Guerre mondiale, Rochefort, non défendue, fut envahie le 12 mai 1940 par les Allemands de la 32è division d'infanterie.
+  La région forestière autour de Rochefort a abrité d'importants réseaux de résistance (notamment l'Armée Secrète), avec des bastions actifs dans les villages voisins comme Forzée et Buissonville.
+   Le 3 janvier 1945, les parachutistes canadiens du <em>1st Canadian Parachute Battalion</em> (rattachés à la 6e division aéroportée britannique) entrent dans la ville en ruines
+  et éliminent les derniers nids de résistance allemande. La ville sera officiellement reconnue « localité victime de faits de guerre 1940-1945 ».
+</p>
+
+<img src="images/rochefort-monument-aux-morts.JPG"
+alt="Monument aux morts de Rochefort"
+class="photo-vedette">
+  
+<p>
+Le Festival International du Rire se déroulant chaque année dans cette ville,
+il était normal qu'on y trouve une statue de l'un des plus célèbres humoristes qui y soit venu.
+Et, c'est lors de son deuxième passage en 1998, que <strong>Raymond Devos</strong> inaugurera sa statue.
+</p>
+
+<img src="images/rochefort04.JPG"
+alt="Statue de Raymond Devos"
+class="photo-discrete">
+
+<div class="gif-voyage">
+<img src="images/marcheur.gif" alt="">
+</div>
+
+
+
+
+
+<div class="note">
+
+📝 Note de voyage : Deux localités qui méritent que j'y retourne prochainement.
+
+</div>
+
+<img src="images/saint-hubert.gif"
+alt="Titre : Saint-Hubert en jaune tacheté"
+style="width:500px; display:block; margin:60px auto 30px auto;">
+
+<p>
+ Surnommée la « Capitale européenne de la chasse et de la nature » depuis 1991, cette ville francophone est située au cœur de l'Ardenne, dans la province de Luxembourg (Région wallonne).
+  Elle est également réputée pour son patrimoine religieux.
+</p>
+
+<img src="images/Basilique-de-Saint-Pierre-et-Paul-a-Saint-Hubert.JPG"
+alt="Description de la photo"
+class="photo-moyenne">
+
+<div class="album-voyage">
+ 
+<h2>📖 Mini-album photos</h2>
+ 
+<div class="album">
+ 
+<img id="photo-album-basilique-sainthubert"
+src="images/saint-hubert-basilique01.JPG"
+class="page-photo"
+alt="Photos de la basilique à Saint-Hubert">
+ 
+<div class="navigation-album">
+ 
+<span class="bouton-album"
+onclick="precedenteSaintHubert()">
+◀
+</span>
+ 
+<span class="numero-page">
+Page <span id="numeroSaintHubert">1</span> / 6
+</span>
+ 
+<span class="bouton-album"
+onclick="suivanteSaintHubert()">
+▶
+</span>
+ 
+</div>
+ 
+</div>
+ 
+</div>
+
+<p>
+Centre touristique important, il jouit d'un vaste environnement boisé. Mais, cette fois, nous nous contentons d'une petite découverte de la ville.
+  Parcourir la région de Saint-Hubert, c'est aussi partir à la découverte des saveurs locales et il y en a pour tous les goûts.<br>
+</p>
+ 
+<div class="galerie-3">
+
+<img src="images/saint-hubert-verticale01.JPG" alt="">
+
+<img src="images/saint-hubert-verticale02.JPG" alt="">
+
+<img src="images/saint-hubert-verticale03.JPG" alt="">
+
+</div>
+
+
+<img src="images/saint-hubert-horizontale01.JPG"
+alt=""
+class="photo-moyenne">
+
+<div class="symboles-centres">
+❦ ❦ ❦
+</div>
+  
+<p style="text-align:center;">
+Bien sûr, il y a du shopping pour le plus grand plaisir de mon amie Véronique.
+</p>
+
+<div class="symboles-centres">
+❦ ❦ ❦
+</div>
+
+<div class="galerie-horizontale">
+
+<img src="images/saint-hubert-horizontale04.JPG" alt="">
+
+  <p style="text-align:justify;">
+L'abbaye de Saint-Pierre en Ardenne (ou abbaye Saint-Hubert) a connu bien des tribulations. Dévastée plus d'une fois, elle fut toujours reconstruite.
+Les bâtiments qui ont survécu datent pour l'essentiel de la période du XVIe au XVIIIe siècle. Juste en-dessous, l'Hôtel de Ville.
+</p>
+
+  
+<img src="images/saint-hubert-horizontale02.JPG" alt="">
+
+<img src="images/saint-hubert-horizontale03.JPG" alt="">
+
+</div>
+
+  
+<img src="images/nom-de-la-seconde-photo.jpg"
+alt=""
+class="photo-discrete">
+
+
+
+<div class="gif-voyage">
+<img src="images/chateau.gif" alt="">
+</div>
+
+
+
+<div class="galerie-3">
+
+<img src="images/photo3.jpg" alt="">
+
+<img src="images/photo4.jpg" alt="">
+
+<img src="images/photo5.jpg" alt="">
+
+</div>
+
+<div class="carnet">
+
+📝 Mon carnet de route
+
+<br><br>
+
+📍 Rochefort
+
+<br>
+
+🏚️ Ruines du château
+
+<br>
+
+🌄 Panorama et points de vue
+
+<br>
+
+🍂 Sentiers pédestres
+
+<br>
+
+⭐ Coup de coeur : Trappiste de Rochefort
+
+<br><br>
+
+📍Saint-Hubert
+
+<br>
+
+⛪Architecture religieuse
+
+<br>
+
+🌆 Balade Centre-ville
+
+<br>
+
+⭐ Découvertes gourmandes
+
+
+</div>
+
+<div style="text-align:center;">
+ <img src="images/mercivisite2.gif" alt="Petit personnage me représentant avec un appareil photo et disant (merci de votre visite)">
+</div>
+
+<div class="signature">
+
+<span style="
+font-family:'Yellowtail', cursive;
+color:#6a3d0f;
+font-size:26px;">
+@fred
+</span>
+
+<br>
+
+<a href="https://fred-hub159.github.io/pourquejemesouvienne"
+target="_blank"
+rel="noopener noreferrer">
+https://fred-hub159.github.io/pourquejemesouvienne
+</a>
+
+</div>
+
+</div>
+
+<!-- ⭐ FORMULAIRE ⭐ -->
+<div style="margin-top:30px; background:#ffffff; padding:25px; border-radius:12px; width:92%; max-width:700px; box-sizing:border-box; border:2px solid #999; margin-left:auto; margin-right:auto;">
+
+    <h2 style="text-align:center; color:#000; margin-top:0;">Laisser un commentaire</h2>
+
+<p style="text-align:center; color:#000; font-size:15px; margin-bottom:15px;">
+    Les commentaires sont soumis à modération et doivent être approuvés avant publication.
+</p>
+
+    
+    <form action="https://api.web3forms.com/submit" method="POST" style="color:#000;">
+<input type="hidden" name="access_key" value="f7e36439-a640-4aac-9d79-cb32c03ca5e3
+">
+
+        <label style="display:block; margin-top:10px;">Votre nom, pseudo ou URL :</label>
+        <input type="text" name="nom" required
+               style="width:100%; padding:10px; border-radius:8px; margin-bottom:15px; box-sizing:border-box; border:1px solid #999;"
+               placeholder="Ex : Marie, Magalou, https://monblog.com">
+
+        <label style="display:block; margin-top:10px;">Votre message :</label>
+        <textarea name="message" required
+                  style="width:100%; height:150px; padding:10px; border-radius:8px; margin-bottom:15px; box-sizing:border-box; border:1px solid #999;"></textarea>
+
+        <!-- ⭐ Champ caché : titre de l’article ⭐ -->
+        <input type="hidden" name="article" value="P'tite balade à Rochefort et à Saint-Hubert">
+        <!-- ⭐ Envoie automatique de l’URL de la page ⭐ -->
+        <input type="hidden" name="page" id="pageField">
+
+        <script>
+            document.getElementById("pageField").value = window.location.href;
+        </script>
+
+        <div style="text-align:center; margin-top:10px;">
+            <button type="submit"
+                    style="padding:10px 20px; background:#e0e0e0; color:#000; border:none; border-radius:8px; font-weight:bold; cursor:pointer;">
+                Envoyer
+            </button>
+        </div>
+
+    </form>
+
+</div>
+
+
+<!-- ⭐ COMMENTAIRES PUBLIES ⭐ -->
+<div style="margin-top:20px; background:#ffffff; padding:25px; border-radius:12px; width:92%; max-width:700px; box-sizing:border-box; border:2px solid #999; margin-left:auto; margin-right:auto;">
+
+    <h2 style="text-align:center; color:#000; margin-top:0;">Commentaires publiés</h2>
+
+
+    <!-- ⭐ Exemple de commentaire ⭐ -->
+  
+    <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="https://musik-stories.blogspot.com/" style="color:#1DA1F2; text-decoration:none;">
+                Pixelie25
+            </a>
+        </strong><br>
+
+       Hé oui, je reviens visiter.<br><br>
+      Il y a toujours des choses qui nous échappent.<br>
+      Je suis vraiment étonnée de voir le travail de reconstruction/restauration du patrimoine car la Belgique, passage stratégique des Allemands, a salement morflé !<br>
+      J'avoue préférer Rochefort dont j'admire l'état des murailles. C'est marrant car à ma première visite, je n'avais pas remarqué les toits en ardoise...<br>
+      Bisous<br>
+
+        <span style="font-size:85%; color:#555;">
+            Posté le : 18/12/2024 à 12:18
+        </span>
+    </div>
+
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+
+   <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="https://musik-stories.blogspot.com/" style="color:#1DA1F2; text-decoration:none;">
+                Pixelie25
+            </a>
+        </strong><br>
+
+       Hello !<br>
+      Ah ! Le plaisir de photos naturelles ;)<br>
+      Nous nous moquons (gentiment) des Belges, qui nous le rendent bien d'ailleurs mais j'ai toujours dit que ce petit pays était une grande nation, tant par son histoire que son patrimoine.<br>
+     Merci pour ce petit voyage culturel ! Et un bilan carbone au poil !<br>
+      Bisous<br>
+
+        <span style="font-size:85%; color:#555;">
+            Posté le : 10/05/2024 à 12:53
+        </span>
+    </div>
+
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+
+
+   
+    <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="https://pochbe.eklablog.com/" style="color:#1DA1F2; text-decoration:none;">
+                Emile.
+
+            </a>
+        </strong><br>
+
+        Coucou Fred. Je passais par hasard car il me semblait que j'avais vu passer une newsletter.
+      Il n'en est rien mais ton billet n'en est pas moins remplie de souvenirs du moins pour moi. 
+      Bonne journée malgré la météo de merd**. Et à bientôt.<br>
+
+        <span style="font-size:85%; color:#555;">
+            Posté le : 04/04/2024 à 11:05
+        </span>
+    </div>
+
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+  
+  
+  <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="https://violette70.eklablog.com/" style="color:#1DA1F2; text-decoration:none;">
+                violette70
+
+            </a>
+        </strong><br>
+
+        Bonjour Fred,<br>
+    Merci pour cette visite découverte bien sympa. Merci<br>
+    de ton gentil passage. Grâce à toi, en cliquant sur l'Allemagne<br>
+    j'en apprends un peu plus et voit que mon fils et ma belle-fille<br>
+    résident en Basse-Saxe (Brême)<br>
+    Belle journée de printemps et douce fin de semaine;<br>
+    Chez nous , la brume pour l'instant mais ça va se lever.<br>
+    Bise amicale<br>
+
+        <span style="font-size:85%; color:#555;">
+            Posté le : 20/03/2024 à 06:56
+        </span>
+    </div>
+
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+  
+  
+  <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="https://monica-breiz.eklablog.fr/" style="color:#1DA1F2; text-decoration:none;">
+                Monica-breiz
+            </a>
+        </strong><br>
+
+        c'est trés beau  pour  voyager par la <br>
+      mais  loin de chez moi <br>
+      j' ai bien aimé  l 'église , ou basilique .<br>
+     je ne savait pas qu il y avait une Roche fort   par la <br>
+     bonne soirée  Fred <br>
+     kénavo<br>
+
+        <span style="font-size:85%; color:#555;">
+            Posté le : 19/03/2024 à 17:44
+        </span>
+    </div>
+
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+  
+  
+ <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="https://janocongobo.eklablog.com/" style="color:#1DA1F2; text-decoration:none;">
+                CONGOBO
+            </a>
+        </strong><br>
+
+         Bon Après-Midi mon très cher FRED<br>
+   Merci pour ton commentaire sur le billet de  JULIEN CLERC<br>
+   Je viens d'en faire un autre en souvenir et pour ne pas l'oublier LE RITAL CLAUDE BARZOTTI je vais le publier maintenant, je sais que le premier tu l'avais apprécié<br>
+   Merci aussi et à nouveau pour le panorama de la petite balade à Rochefort<br>
+   Avec troute mon Amitié<br>
+   Bonne soirée<br>
+   Jean<br>
+
+        <span style="font-size:85%; color:#555;">
+            Posté le : 24/02/2024 à 16:20
+        </span>
+    </div>
+
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+  
+  
+   <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="https://naturaimer.eklablog.com/" style="color:#1DA1F2; text-decoration:none;">
+                Marisarah
+            </a>
+        </strong><br>
+
+        Super article, eh ben oui ça concerne la Belgique pas loin de chez moi, de surcroît belles photos, merci, bonne journée.<br>
+
+        <span style="font-size:85%; color:#555;">
+            Posté le : 24/02/2024 à 12:18
+        </span>
+    </div>
+
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+  
+  
+    <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="https://j-francois.eklablog.com/" style="color:#1DA1F2; text-decoration:none;">
+                j-françois 1
+            </a>
+        </strong><br>
+
+        Bonjour Fred <br>
+      Je connais bien la première ville je l'ai visitée il y a une quinzaine d'années, j'ai bu une bonne bière trappiste de l'abbaye de Rochefort. A St Hubert l'abbaye mérite une visite . Bonne fin de semaine<br>
+
+        <span style="font-size:85%; color:#555;">
+            Posté le : 23/02/2024 à 14:15
+        </span>
+    </div>
+
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+
+
+   <div style="margin-bottom:15px; color:#000;">
+    <strong style="color:#1DA1F2;">
+        justelenoir (plus adresse du blog ?)
+    </strong><br>
+    Bonjour,merci de cette petite visite, balade en images<br>
+     et des infos que tu donnes là<br><br>
+     ou sont les demoiselles de Rochefort ? LOL<br><br>
+     C'est mon passage du vendrediPour vous souhaiterSur vos blogs, mes amisUn weekend de beau temps favoriséL'hiver s'en est bien alléPorter le froid vers d'autres lieux
+     Rêvons déjà d'un printemps merveilleuxMais un retour de baton va t il nous toucher ?<br>
+
+     
+    <span style="font-size:85%; color:#555;">Posté le : 23/02/2024 à 11:01</span>
+</div>
+
+
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div> 
+  
+  
+   <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="https://blogababa.eklablog.com/" style="color:#1DA1F2; text-decoration:none;">
+                babacmoi
+            </a>
+        </strong><br>
+
+        Magnifique cette basilique. Voila des moments intenses.<br>
+     Je te souhaite un bon week end<br>
+
+        <span style="font-size:85%; color:#555;">
+            Posté le : 23/02/2024 à 10:15
+        </span>
+    </div>
+
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+
+   <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="https://janocongobo.eklablog.com/" style="color:#1DA1F2; text-decoration:none;">
+                CONGOBO
+            </a>
+        </strong><br>
+
+         Bonjour mon très cher FRE<br>
+   Merci déjà pour le nouveau look de la présentation de ton blog<br>
+   Merci pour ce panorama aussi de la Rochelle, Ville que je ne connais pas<br>
+   Je te remercie et partage ton avis sur le commentaire et contenu sur STROMAE<br>
+     Amitié sincère<br>
+   Jean<br>
+
+        <span style="font-size:85%; color:#555;">
+            Posté le : 23/02/2024 à 09:27
+        </span>
+    </div>
+
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+  
+  
+    <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="https://albert-danielle.eklablog.com/" style="color:#1DA1F2; text-decoration:none;">
+                bebert33
+            </a>
+        </strong><br>
+
+        bonsoir Fred , ah oui une ville que je découvre avec tes photos !!  et toutes ces églises sont magnifiques ! j'aime +++ merci pour le partage belle fin de semaine a +<br>
+
+        <span style="font-size:85%; color:#555;">
+            Posté le : 22/02/2024 à 19:20
+        </span>
+    </div>
+
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+
+   <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="https://pochbe.eklablog.com/" style="color:#1DA1F2; text-decoration:none;">
+                Emile.
+
+            </a>
+        </strong><br>
+
+        Bonjour Fred. Voilà deux communes que je connais bien surtout la deuxième pour y avoir usé mes fonds de culottes sur les bancs des frères maristes
+     et tu viens de me faire faire un sacré bond en arrière de plusieurs décennies lol. Merci à toi de ce joli partage. Bonne fin de semaine malgré la morosité de notre météo.<br>
+
+        <span style="font-size:85%; color:#555;">
+            Posté le : 22/02/2024 à 17:25
+        </span>
+    </div>
+
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+  
+  
+   <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="https://mouneluna.eklablog.com/" style="color:#1DA1F2; text-decoration:none;">
+                Mouneluna77
+            </a>
+        </strong><br>
+
+        Rochefort, bien connue grace aux demoiselles du même nom.<br>
+     bisousbisous<br>
+
+        <span style="font-size:85%; color:#555;">
+            Posté le : 22/02/2024 à 15:10
+        </span>
+    </div>
+
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+
+    <div style="margin-bottom:15px; color:#000;">
+    <strong style="color:#1DA1F2;">
+        claudielapicarde (plus adresse du blog ?)
+    </strong><br>
+    Un beau petit tour chez les belges, nos voisins, ils sont accueillants. <br>
+
+     
+    <span style="font-size:85%; color:#555;">Posté le : 22/02/2024 à 14:55</span>
+</div>
+
+
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div> 
+  
+  
+  <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="https://casaphoto3-06.eklablog.com/" style="color:#1DA1F2; text-decoration:none;">
+                la casa photo 06
+            </a>
+        </strong><br>
+
+        Merci pour ce beau tour d'horizon. Je trouve la basilique St Hubert superbe avec ces colonnes <br>
+    à 2 couleurs!<br>
+    Très belle journée.<br>
+    danièle<br>
+
+        <span style="font-size:85%; color:#555;">
+            Posté le : 22/02/2024 à 14:25
+        </span>
+    </div>
+
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+  
+ <!-- ⭐
+  
+  <div style="margin-bottom:15px; color:#000;">
+        <strong style="color:#1DA1F2;">
+            <a href="https://……" style="color:#1DA1F2; text-decoration:none;">
+                NOM
+            </a>
+        </strong><br>
+
+        TEXTE DU COMMENTAIRE<br>
+
+        <span style="font-size:85%; color:#555;">
+            Posté le : JJ/MM/AAAA à HH:MM
+        </span>
+    </div>
+
+    <div style="width:60%; height:1px; background:#ccc; margin:20px auto;"></div>
+
+    <!-- ⭐ Fin des commentaires ⭐ -->
+</div>
+
+
+     <!-- FOOTER -->
+
+  
+<footer>
+© Frédéric — Pour que je me souvienne
+</footer>
+
+<script>
+
+const photos = [
+"images/rochefort01.jpg",
+"images/rochefort-vero.jpg",
+"images/rochefort02.jpg",
+"images/rochefort03.jpg",
+];
+
+const photosSaintHubert = [
+"images/saint-hubert-basilique01.JPG",
+"images/saint-hubert-basilique02.JPG",
+"images/saint-hubert-basilique03.JPG",
+"images/saint-hubert-basilique04.JPG",
+"images/saint-hubert-basilique05.JPG",
+"images/saint-hubert-basilique06.JPG"
+];
+
+let page = 0;
+let pageSaintHubert = 0;
+
+
+
+function afficherPhoto(){
+
+document.getElementById("photo-album").src = photos[page];
+
+document.getElementById("numero").textContent = page + 1;
+
+}
+
+function suivante(){
+
+if(page < photos.length - 1){
+
+page++;
+
+afficherPhoto();
+
+}
+
+}
+
+function precedente(){
+
+if(page > 0){
+
+page--;
+
+afficherPhoto();
+
+}
+
+}
+
+ function afficherPhotoSaintHubert(){
+
+document.getElementById("photo-album-basilique-sainthubert").src =
+photosSaintHubert[pageSaintHubert];
+document.getElementById("numeroSaintHubert").textContent = pageSaintHubert + 1;
+} 
+
+function suivanteSaintHubert(){
+
+if(pageSaintHubert < photosSaintHubert.length - 1){
+
+pageSaintHubert++;
+
+afficherPhotoSaintHubert();
+
+}
+
+}
+
+function precedenteSaintHubert(){
+
+if(pageSaintHubert > 0){
+
+pageSaintHubert--;
+
+afficherPhotoSaintHubert();
+
+}
+
+}
+
+</script>
+  
+</body>
+</html>
