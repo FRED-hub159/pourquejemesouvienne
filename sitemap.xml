@@ -1,70 +1,255 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://fred-hub159.github.io/pourquejemesouvienne/</loc>
-  </url>
-
-  <url>
-    <loc>https://fred-hub159.github.io/pourquejemesouvienne/index.html</loc>
-  </url>
-
-  <url>
-    <loc>https://fred-hub159.github.io/pourquejemesouvienne/archives.html</loc>
-  </url>
-
-  <url>
-    <loc>https://fred-hub159.github.io/pourquejemesouvienne/apropos.html</loc>
-  </url>
-
-  <url>
-    <loc>https://fred-hub159.github.io/pourquejemesouvienne/communaute.html</loc>
-  </url>
-
-  <!-- Articles Swing -->
-  <url>
-    <loc>https://fred-hub159.github.io/pourquejemesouvienne/article-la-saga-du-swing-01.html</loc>
-  </url>
-  <url>
-    <loc>https://fred-hub159.github.io/pourquejemesouvienne/article-la-saga-du-swing-02.html</loc>
-  </url>
-
-  <!-- Modèles -->
-  <url>
-    <loc>https://fred-hub159.github.io/pourquejemesouvienne/modele-actrice.html</loc>
-  </url>
-  <url>
-    <loc>https://fred-hub159.github.io/pourquejemesouvienne/modele-actrice2.html</loc>
-  </url>
-  <url>
-    <loc>https://fred-hub159.github.io/pourquejemesouvienne/modele-acteur.html</loc>
-  </url>
-  <url>
-    <loc>https://fred-hub159.github.io/pourquejemesouvienne/modele-film.html</loc>
-  </url>
-
-  <!-- Le temps d'avant -->
-  <url>
-    <loc>https://fred-hub159.github.io/pourquejemesouvienne/article-le-temps-d-avant-modele-ecole.html</loc>
-  </url>
-  <url>
-    <loc>https://fred-hub159.github.io/pourquejemesouvienne/article-le-temps-d-avant-modele-metiers.html</loc>
-  </url>
-    <url>
-    <loc>https://fred-hub159.github.io/pourquejemesouvienne/rochefort-et-st-hubert.html</loc>
-  </url>
-
-  <url>
-    <loc>https://fred-hub159.github.io/pourquejemesouvienne/gare-virtuel-de-mes-voyages.html</loc>
-  </url>
-
-  <url>
-    <loc>https://fred-hub159.github.io/pourquejemesouvienne/defi-photos-octobre-2026.html</loc>
-  </url>
-
-  <url>
-    <loc>https://fred-hub159.github.io/pourquejemesouvienne/la-saga-du-swing-actualite-10-26.html</loc>
-  </url>
-
-
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/2026-Noel.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/acteur-marlon-brando.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/acteur-montgomery-clift.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/actrice-olivia-de-havilland.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/anniversaire-michael-buble.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/anniversaire-paul-anka.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/apropos.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/archives.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/art-et-beaute-03-10-26.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/art-et-beaute-06-09-26.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/art-et-beaute-24-11-26.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/art-et-beaute-25-10-26.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/cannelle-2.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/cannelle-3.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/cannelle.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/chronique-1962.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/cloclo-1962.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/communaute.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/decouverte-a-ypres.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/decouverte-surprenante-en-egypte.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/defi-photos-aout-2026.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/defi-photos-decembre-2026.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/defi-photos-novembre-2026.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/defi-photos-octobre-2026.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/film-la-canonniere-du-yang-tse.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/film-le-nom-de-la-rose.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/gare-virtuel-de-mes-voyages.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/hommage-brigitte-bardot.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/humanite-La-vieillesse.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/humanite-un-homme-sage.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/humour-09-11-26.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/jazz-et-blues-au-cinema-2.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/jazz-et-blues-au-cinema-3.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/jazz-et-blues-au-cinema.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/la-faune-la-corneille-noire.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/la-faune-la-fouine.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/la-faune-le-castor.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/la-faune-le-pigeon.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/la-faune-le-renard.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/la-saga-du-swing-01.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/la-saga-du-swing-02.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/la-saga-du-swing-03.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/la-saga-du-swing-actualite-10-26.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/la-saga-du-swing-actualite-12-26.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/la-saga-du-swing-avant-propos.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/la-saga-du-swing-nelle-generation-08.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/le-temps-d-avant-images-de-l-enfance.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/le-temps-d-avant-metiers1.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/le-temps-d-avant-metiers2.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/litterature-bio-francoise-hardy.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/litterature-le-signe-du-loup.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/litterature-maitre-hiram.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/musee-virtuel-du-temps.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/nouvelle-espece-de-dinosaure.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/parodie-de-chanson-La-vie-en-rose.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/parodie-de-chanson-le-sud.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/reve-ta-vie-en-couleurs-11-26.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/reve-ta-vie-en-couleurs.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/rochefort-et-st-hubert.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/stop-ou-encore-chansons-de-noel-2.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/stop-ou-encore-chansons-de-noel-3.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/stop-ou-encore-chansons-de-noel-4.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/stop-ou-encore-chansons-de-noel-5.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/stop-ou-encore-chansons-de-noel-6.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/stop-ou-encore-chansons-de-noel-7.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/stop-ou-encore-chansons-de-noel-bonus.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/stop-ou-encore-chansons-de-noel.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/stop-ou-encore-george-michael-2.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/stop-ou-encore-george-michael-3.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/stop-ou-encore-george-michael-4.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/stop-ou-encore-george-michael.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/stop-ou-encore-kim-wilde-2.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/stop-ou-encore-kim-wilde-3.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/stop-ou-encore-kim-wilde-4.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/stop-ou-encore-kim-wilde-5.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/stop-ou-encore-kim-wilde-6.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/stop-ou-encore-kim-wilde-7.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/stop-ou-encore-kim-wilde-bonus.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/stop-ou-encore-kim-wilde.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/television-anniversaire-2.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/television-anniversaire.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/versions-diverses-nous.html</loc>
+</url>
+<url>
+<loc>https://fred-hub159.github.io/pourquejemesouvienne/versions-diverses-sunny.html</loc>
+</url>
 </urlset>
